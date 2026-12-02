@@ -10,33 +10,355 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as BookDescriptionsAGlimpseIntoFantasyRouteImport } from './routes/book-descriptions-a-glimpse-into-fantasy'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ContactChristinaWeigandRouteImport } from './routes/contact-christina-weigand'
+import { Route as DragonDisciplesRouteImport } from './routes/dragon-disciples'
+import { Route as ExploringFantasyWorldsRouteImport } from './routes/exploring-fantasy-worlds'
+import { Route as HelloWorldRouteImport } from './routes/hello-world'
+import { Route as HomeSavorRouteImport } from './routes/home-savor'
+import { Route as JoinTheAdventureNewsletterSignupRouteImport } from './routes/join-the-adventure-newsletter-signup'
+import { Route as MeetTheAuthorChristinaWeigandRouteImport } from './routes/meet-the-author-christina-weigand'
+import { Route as MeetTheCharactersRouteImport } from './routes/meet-the-characters'
+import { Route as PalaceOfTheTwelvePillarsTrilogyRouteImport } from './routes/palace-of-the-twelve-pillars-trilogy'
+import { Route as ResourcesRouteImport } from './routes/resources'
+import { Route as ShopRouteImport } from './routes/shop'
+import { Route as ThePowerOfFaithInFictionRouteImport } from './routes/the-power-of-faith-in-fiction'
+import { Route as AuthorAdminRouteImport } from './routes/author.admin'
+import { Route as CategoryBiographyRouteImport } from './routes/category.biography'
+import { Route as CategoryBooksRouteImport } from './routes/category.books'
+import { Route as CategoryContactRouteImport } from './routes/category.contact'
+import { Route as CategoryFaithRouteImport } from './routes/category.faith'
+import { Route as CategoryFantasyRouteImport } from './routes/category.fantasy'
+import { Route as CategoryNewsletterRouteImport } from './routes/category.newsletter'
+import { Route as CategoryUncategorizedRouteImport } from './routes/category.uncategorized'
+import { Route as ExploringFantasyWorldsResurrectionRouteImport } from './routes/exploring-fantasy-worlds_.resurrection'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookDescriptionsAGlimpseIntoFantasyRoute =
+  BookDescriptionsAGlimpseIntoFantasyRouteImport.update({
+    id: '/book-descriptions-a-glimpse-into-fantasy',
+    path: '/book-descriptions-a-glimpse-into-fantasy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactChristinaWeigandRoute = ContactChristinaWeigandRouteImport.update({
+  id: '/contact-christina-weigand',
+  path: '/contact-christina-weigand',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DragonDisciplesRoute = DragonDisciplesRouteImport.update({
+  id: '/dragon-disciples',
+  path: '/dragon-disciples',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExploringFantasyWorldsRoute = ExploringFantasyWorldsRouteImport.update({
+  id: '/exploring-fantasy-worlds',
+  path: '/exploring-fantasy-worlds',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HelloWorldRoute = HelloWorldRouteImport.update({
+  id: '/hello-world',
+  path: '/hello-world',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HomeSavorRoute = HomeSavorRouteImport.update({
+  id: '/home-savor',
+  path: '/home-savor',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JoinTheAdventureNewsletterSignupRoute =
+  JoinTheAdventureNewsletterSignupRouteImport.update({
+    id: '/join-the-adventure-newsletter-signup',
+    path: '/join-the-adventure-newsletter-signup',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MeetTheAuthorChristinaWeigandRoute =
+  MeetTheAuthorChristinaWeigandRouteImport.update({
+    id: '/meet-the-author-christina-weigand',
+    path: '/meet-the-author-christina-weigand',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MeetTheCharactersRoute = MeetTheCharactersRouteImport.update({
+  id: '/meet-the-characters',
+  path: '/meet-the-characters',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PalaceOfTheTwelvePillarsTrilogyRoute =
+  PalaceOfTheTwelvePillarsTrilogyRouteImport.update({
+    id: '/palace-of-the-twelve-pillars-trilogy',
+    path: '/palace-of-the-twelve-pillars-trilogy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ResourcesRoute = ResourcesRouteImport.update({
+  id: '/resources',
+  path: '/resources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopRoute = ShopRouteImport.update({
+  id: '/shop',
+  path: '/shop',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThePowerOfFaithInFictionRoute =
+  ThePowerOfFaithInFictionRouteImport.update({
+    id: '/the-power-of-faith-in-fiction',
+    path: '/the-power-of-faith-in-fiction',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AuthorAdminRoute = AuthorAdminRouteImport.update({
+  id: '/author/admin',
+  path: '/author/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryBiographyRoute = CategoryBiographyRouteImport.update({
+  id: '/category/biography',
+  path: '/category/biography',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryBooksRoute = CategoryBooksRouteImport.update({
+  id: '/category/books',
+  path: '/category/books',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryContactRoute = CategoryContactRouteImport.update({
+  id: '/category/contact',
+  path: '/category/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryFaithRoute = CategoryFaithRouteImport.update({
+  id: '/category/faith',
+  path: '/category/faith',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryFantasyRoute = CategoryFantasyRouteImport.update({
+  id: '/category/fantasy',
+  path: '/category/fantasy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryNewsletterRoute = CategoryNewsletterRouteImport.update({
+  id: '/category/newsletter',
+  path: '/category/newsletter',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryUncategorizedRoute = CategoryUncategorizedRouteImport.update({
+  id: '/category/uncategorized',
+  path: '/category/uncategorized',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExploringFantasyWorldsResurrectionRoute =
+  ExploringFantasyWorldsResurrectionRouteImport.update({
+    id: '/exploring-fantasy-worlds_/resurrection',
+    path: '/exploring-fantasy-worlds/resurrection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/book-descriptions-a-glimpse-into-fantasy': typeof BookDescriptionsAGlimpseIntoFantasyRoute
+  '/contact': typeof ContactRoute
+  '/contact-christina-weigand': typeof ContactChristinaWeigandRoute
+  '/dragon-disciples': typeof DragonDisciplesRoute
+  '/exploring-fantasy-worlds': typeof ExploringFantasyWorldsRoute
+  '/hello-world': typeof HelloWorldRoute
+  '/home-savor': typeof HomeSavorRoute
+  '/join-the-adventure-newsletter-signup': typeof JoinTheAdventureNewsletterSignupRoute
+  '/meet-the-author-christina-weigand': typeof MeetTheAuthorChristinaWeigandRoute
+  '/meet-the-characters': typeof MeetTheCharactersRoute
+  '/palace-of-the-twelve-pillars-trilogy': typeof PalaceOfTheTwelvePillarsTrilogyRoute
+  '/resources': typeof ResourcesRoute
+  '/shop': typeof ShopRoute
+  '/the-power-of-faith-in-fiction': typeof ThePowerOfFaithInFictionRoute
+  '/author/admin': typeof AuthorAdminRoute
+  '/category/biography': typeof CategoryBiographyRoute
+  '/category/books': typeof CategoryBooksRoute
+  '/category/contact': typeof CategoryContactRoute
+  '/category/faith': typeof CategoryFaithRoute
+  '/category/fantasy': typeof CategoryFantasyRoute
+  '/category/newsletter': typeof CategoryNewsletterRoute
+  '/category/uncategorized': typeof CategoryUncategorizedRoute
+  '/exploring-fantasy-worlds/resurrection': typeof ExploringFantasyWorldsResurrectionRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/book-descriptions-a-glimpse-into-fantasy': typeof BookDescriptionsAGlimpseIntoFantasyRoute
+  '/contact': typeof ContactRoute
+  '/contact-christina-weigand': typeof ContactChristinaWeigandRoute
+  '/dragon-disciples': typeof DragonDisciplesRoute
+  '/exploring-fantasy-worlds': typeof ExploringFantasyWorldsRoute
+  '/hello-world': typeof HelloWorldRoute
+  '/home-savor': typeof HomeSavorRoute
+  '/join-the-adventure-newsletter-signup': typeof JoinTheAdventureNewsletterSignupRoute
+  '/meet-the-author-christina-weigand': typeof MeetTheAuthorChristinaWeigandRoute
+  '/meet-the-characters': typeof MeetTheCharactersRoute
+  '/palace-of-the-twelve-pillars-trilogy': typeof PalaceOfTheTwelvePillarsTrilogyRoute
+  '/resources': typeof ResourcesRoute
+  '/shop': typeof ShopRoute
+  '/the-power-of-faith-in-fiction': typeof ThePowerOfFaithInFictionRoute
+  '/author/admin': typeof AuthorAdminRoute
+  '/category/biography': typeof CategoryBiographyRoute
+  '/category/books': typeof CategoryBooksRoute
+  '/category/contact': typeof CategoryContactRoute
+  '/category/faith': typeof CategoryFaithRoute
+  '/category/fantasy': typeof CategoryFantasyRoute
+  '/category/newsletter': typeof CategoryNewsletterRoute
+  '/category/uncategorized': typeof CategoryUncategorizedRoute
+  '/exploring-fantasy-worlds/resurrection': typeof ExploringFantasyWorldsResurrectionRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/book-descriptions-a-glimpse-into-fantasy': typeof BookDescriptionsAGlimpseIntoFantasyRoute
+  '/contact': typeof ContactRoute
+  '/contact-christina-weigand': typeof ContactChristinaWeigandRoute
+  '/dragon-disciples': typeof DragonDisciplesRoute
+  '/exploring-fantasy-worlds': typeof ExploringFantasyWorldsRoute
+  '/hello-world': typeof HelloWorldRoute
+  '/home-savor': typeof HomeSavorRoute
+  '/join-the-adventure-newsletter-signup': typeof JoinTheAdventureNewsletterSignupRoute
+  '/meet-the-author-christina-weigand': typeof MeetTheAuthorChristinaWeigandRoute
+  '/meet-the-characters': typeof MeetTheCharactersRoute
+  '/palace-of-the-twelve-pillars-trilogy': typeof PalaceOfTheTwelvePillarsTrilogyRoute
+  '/resources': typeof ResourcesRoute
+  '/shop': typeof ShopRoute
+  '/the-power-of-faith-in-fiction': typeof ThePowerOfFaithInFictionRoute
+  '/author/admin': typeof AuthorAdminRoute
+  '/category/biography': typeof CategoryBiographyRoute
+  '/category/books': typeof CategoryBooksRoute
+  '/category/contact': typeof CategoryContactRoute
+  '/category/faith': typeof CategoryFaithRoute
+  '/category/fantasy': typeof CategoryFantasyRoute
+  '/category/newsletter': typeof CategoryNewsletterRoute
+  '/category/uncategorized': typeof CategoryUncategorizedRoute
+  '/exploring-fantasy-worlds_/resurrection': typeof ExploringFantasyWorldsResurrectionRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/book-descriptions-a-glimpse-into-fantasy'
+    | '/contact'
+    | '/contact-christina-weigand'
+    | '/dragon-disciples'
+    | '/exploring-fantasy-worlds'
+    | '/hello-world'
+    | '/home-savor'
+    | '/join-the-adventure-newsletter-signup'
+    | '/meet-the-author-christina-weigand'
+    | '/meet-the-characters'
+    | '/palace-of-the-twelve-pillars-trilogy'
+    | '/resources'
+    | '/shop'
+    | '/the-power-of-faith-in-fiction'
+    | '/author/admin'
+    | '/category/biography'
+    | '/category/books'
+    | '/category/contact'
+    | '/category/faith'
+    | '/category/fantasy'
+    | '/category/newsletter'
+    | '/category/uncategorized'
+    | '/exploring-fantasy-worlds/resurrection'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/book-descriptions-a-glimpse-into-fantasy'
+    | '/contact'
+    | '/contact-christina-weigand'
+    | '/dragon-disciples'
+    | '/exploring-fantasy-worlds'
+    | '/hello-world'
+    | '/home-savor'
+    | '/join-the-adventure-newsletter-signup'
+    | '/meet-the-author-christina-weigand'
+    | '/meet-the-characters'
+    | '/palace-of-the-twelve-pillars-trilogy'
+    | '/resources'
+    | '/shop'
+    | '/the-power-of-faith-in-fiction'
+    | '/author/admin'
+    | '/category/biography'
+    | '/category/books'
+    | '/category/contact'
+    | '/category/faith'
+    | '/category/fantasy'
+    | '/category/newsletter'
+    | '/category/uncategorized'
+    | '/exploring-fantasy-worlds/resurrection'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/book-descriptions-a-glimpse-into-fantasy'
+    | '/contact'
+    | '/contact-christina-weigand'
+    | '/dragon-disciples'
+    | '/exploring-fantasy-worlds'
+    | '/hello-world'
+    | '/home-savor'
+    | '/join-the-adventure-newsletter-signup'
+    | '/meet-the-author-christina-weigand'
+    | '/meet-the-characters'
+    | '/palace-of-the-twelve-pillars-trilogy'
+    | '/resources'
+    | '/shop'
+    | '/the-power-of-faith-in-fiction'
+    | '/author/admin'
+    | '/category/biography'
+    | '/category/books'
+    | '/category/contact'
+    | '/category/faith'
+    | '/category/fantasy'
+    | '/category/newsletter'
+    | '/category/uncategorized'
+    | '/exploring-fantasy-worlds_/resurrection'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  BookDescriptionsAGlimpseIntoFantasyRoute: typeof BookDescriptionsAGlimpseIntoFantasyRoute
+  ContactRoute: typeof ContactRoute
+  ContactChristinaWeigandRoute: typeof ContactChristinaWeigandRoute
+  DragonDisciplesRoute: typeof DragonDisciplesRoute
+  ExploringFantasyWorldsRoute: typeof ExploringFantasyWorldsRoute
+  HelloWorldRoute: typeof HelloWorldRoute
+  HomeSavorRoute: typeof HomeSavorRoute
+  JoinTheAdventureNewsletterSignupRoute: typeof JoinTheAdventureNewsletterSignupRoute
+  MeetTheAuthorChristinaWeigandRoute: typeof MeetTheAuthorChristinaWeigandRoute
+  MeetTheCharactersRoute: typeof MeetTheCharactersRoute
+  PalaceOfTheTwelvePillarsTrilogyRoute: typeof PalaceOfTheTwelvePillarsTrilogyRoute
+  ResourcesRoute: typeof ResourcesRoute
+  ShopRoute: typeof ShopRoute
+  ThePowerOfFaithInFictionRoute: typeof ThePowerOfFaithInFictionRoute
+  AuthorAdminRoute: typeof AuthorAdminRoute
+  CategoryBiographyRoute: typeof CategoryBiographyRoute
+  CategoryBooksRoute: typeof CategoryBooksRoute
+  CategoryContactRoute: typeof CategoryContactRoute
+  CategoryFaithRoute: typeof CategoryFaithRoute
+  CategoryFantasyRoute: typeof CategoryFantasyRoute
+  CategoryNewsletterRoute: typeof CategoryNewsletterRoute
+  CategoryUncategorizedRoute: typeof CategoryUncategorizedRoute
+  ExploringFantasyWorldsResurrectionRoute: typeof ExploringFantasyWorldsResurrectionRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +370,205 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/book-descriptions-a-glimpse-into-fantasy': {
+      id: '/book-descriptions-a-glimpse-into-fantasy'
+      path: '/book-descriptions-a-glimpse-into-fantasy'
+      fullPath: '/book-descriptions-a-glimpse-into-fantasy'
+      preLoaderRoute: typeof BookDescriptionsAGlimpseIntoFantasyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact-christina-weigand': {
+      id: '/contact-christina-weigand'
+      path: '/contact-christina-weigand'
+      fullPath: '/contact-christina-weigand'
+      preLoaderRoute: typeof ContactChristinaWeigandRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dragon-disciples': {
+      id: '/dragon-disciples'
+      path: '/dragon-disciples'
+      fullPath: '/dragon-disciples'
+      preLoaderRoute: typeof DragonDisciplesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exploring-fantasy-worlds': {
+      id: '/exploring-fantasy-worlds'
+      path: '/exploring-fantasy-worlds'
+      fullPath: '/exploring-fantasy-worlds'
+      preLoaderRoute: typeof ExploringFantasyWorldsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hello-world': {
+      id: '/hello-world'
+      path: '/hello-world'
+      fullPath: '/hello-world'
+      preLoaderRoute: typeof HelloWorldRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/home-savor': {
+      id: '/home-savor'
+      path: '/home-savor'
+      fullPath: '/home-savor'
+      preLoaderRoute: typeof HomeSavorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/join-the-adventure-newsletter-signup': {
+      id: '/join-the-adventure-newsletter-signup'
+      path: '/join-the-adventure-newsletter-signup'
+      fullPath: '/join-the-adventure-newsletter-signup'
+      preLoaderRoute: typeof JoinTheAdventureNewsletterSignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/meet-the-author-christina-weigand': {
+      id: '/meet-the-author-christina-weigand'
+      path: '/meet-the-author-christina-weigand'
+      fullPath: '/meet-the-author-christina-weigand'
+      preLoaderRoute: typeof MeetTheAuthorChristinaWeigandRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/meet-the-characters': {
+      id: '/meet-the-characters'
+      path: '/meet-the-characters'
+      fullPath: '/meet-the-characters'
+      preLoaderRoute: typeof MeetTheCharactersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/palace-of-the-twelve-pillars-trilogy': {
+      id: '/palace-of-the-twelve-pillars-trilogy'
+      path: '/palace-of-the-twelve-pillars-trilogy'
+      fullPath: '/palace-of-the-twelve-pillars-trilogy'
+      preLoaderRoute: typeof PalaceOfTheTwelvePillarsTrilogyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources': {
+      id: '/resources'
+      path: '/resources'
+      fullPath: '/resources'
+      preLoaderRoute: typeof ResourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop': {
+      id: '/shop'
+      path: '/shop'
+      fullPath: '/shop'
+      preLoaderRoute: typeof ShopRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/the-power-of-faith-in-fiction': {
+      id: '/the-power-of-faith-in-fiction'
+      path: '/the-power-of-faith-in-fiction'
+      fullPath: '/the-power-of-faith-in-fiction'
+      preLoaderRoute: typeof ThePowerOfFaithInFictionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/author/admin': {
+      id: '/author/admin'
+      path: '/author/admin'
+      fullPath: '/author/admin'
+      preLoaderRoute: typeof AuthorAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/category/biography': {
+      id: '/category/biography'
+      path: '/category/biography'
+      fullPath: '/category/biography'
+      preLoaderRoute: typeof CategoryBiographyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/category/books': {
+      id: '/category/books'
+      path: '/category/books'
+      fullPath: '/category/books'
+      preLoaderRoute: typeof CategoryBooksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/category/contact': {
+      id: '/category/contact'
+      path: '/category/contact'
+      fullPath: '/category/contact'
+      preLoaderRoute: typeof CategoryContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/category/faith': {
+      id: '/category/faith'
+      path: '/category/faith'
+      fullPath: '/category/faith'
+      preLoaderRoute: typeof CategoryFaithRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/category/fantasy': {
+      id: '/category/fantasy'
+      path: '/category/fantasy'
+      fullPath: '/category/fantasy'
+      preLoaderRoute: typeof CategoryFantasyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/category/newsletter': {
+      id: '/category/newsletter'
+      path: '/category/newsletter'
+      fullPath: '/category/newsletter'
+      preLoaderRoute: typeof CategoryNewsletterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/category/uncategorized': {
+      id: '/category/uncategorized'
+      path: '/category/uncategorized'
+      fullPath: '/category/uncategorized'
+      preLoaderRoute: typeof CategoryUncategorizedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exploring-fantasy-worlds_/resurrection': {
+      id: '/exploring-fantasy-worlds_/resurrection'
+      path: '/exploring-fantasy-worlds/resurrection'
+      fullPath: '/exploring-fantasy-worlds/resurrection'
+      preLoaderRoute: typeof ExploringFantasyWorldsResurrectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  BookDescriptionsAGlimpseIntoFantasyRoute:
+    BookDescriptionsAGlimpseIntoFantasyRoute,
+  ContactRoute: ContactRoute,
+  ContactChristinaWeigandRoute: ContactChristinaWeigandRoute,
+  DragonDisciplesRoute: DragonDisciplesRoute,
+  ExploringFantasyWorldsRoute: ExploringFantasyWorldsRoute,
+  HelloWorldRoute: HelloWorldRoute,
+  HomeSavorRoute: HomeSavorRoute,
+  JoinTheAdventureNewsletterSignupRoute: JoinTheAdventureNewsletterSignupRoute,
+  MeetTheAuthorChristinaWeigandRoute: MeetTheAuthorChristinaWeigandRoute,
+  MeetTheCharactersRoute: MeetTheCharactersRoute,
+  PalaceOfTheTwelvePillarsTrilogyRoute: PalaceOfTheTwelvePillarsTrilogyRoute,
+  ResourcesRoute: ResourcesRoute,
+  ShopRoute: ShopRoute,
+  ThePowerOfFaithInFictionRoute: ThePowerOfFaithInFictionRoute,
+  AuthorAdminRoute: AuthorAdminRoute,
+  CategoryBiographyRoute: CategoryBiographyRoute,
+  CategoryBooksRoute: CategoryBooksRoute,
+  CategoryContactRoute: CategoryContactRoute,
+  CategoryFaithRoute: CategoryFaithRoute,
+  CategoryFantasyRoute: CategoryFantasyRoute,
+  CategoryNewsletterRoute: CategoryNewsletterRoute,
+  CategoryUncategorizedRoute: CategoryUncategorizedRoute,
+  ExploringFantasyWorldsResurrectionRoute:
+    ExploringFantasyWorldsResurrectionRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

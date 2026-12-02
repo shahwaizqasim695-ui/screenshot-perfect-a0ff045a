@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep TanStack Start's typed file routes for every preserved source URL; the platform's router and TypeScript bootstrap are required for deployment.
+- Render audited original content through the shared HTML-to-React adapter and original-content data files; this preserves source wording while centralizing navigation, controls, and presentation.
+- Reference original media via Lovable asset pointers; downloaded image binaries must remain outside the repository.
+- Keep original forms directed to their original WordPress POST destinations; never simulate successful delivery or introduce a replacement service without an explicit integration request.
